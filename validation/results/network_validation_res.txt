@@ -1,0 +1,223 @@
+=================================================================
+                  START BATCH RUN: 20-04-2026
+=================================================================
+
+Positivity Threshold = 0.75
+
+------------------ Training hyperparameters ---------------------
+
+Learning rate = 0.02
+Momentum coefficient = 0.80
+Number of epochs = 50.00
+Minibatch size = 64.00
+Regularization coefficient = 0.04
+
+Positivity Threshold = 0.75
+
+------------------------------------------------------------------
+
+------------------------- Model 1 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  64  32  16   1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.5672
+Validation F1-score: 0.5667
+
+Training precision: 0.9941
+Validation precision: 0.9940
+
+Training recall: 0.3974
+Validation recall: 0.3972
+
+------------------------------------------------------------------
+
+------------------------- Model 2 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  128   64   32    1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.5448
+Validation F1-score: 0.5420
+
+Training precision: 0.9954
+Validation precision: 0.9958
+
+Training recall: 0.3752
+Validation recall: 0.3737
+
+------------------------------------------------------------------
+
+------------------------- Model 3 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  256   64   16    1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.5527
+Validation F1-score: 0.5645
+
+Training precision: 0.9945
+Validation precision: 0.9963
+
+Training recall: 0.3837
+Validation recall: 0.3963
+
+------------------------------------------------------------------
+
+------------------------- Model 4 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  64  16   1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.5847
+Validation F1-score: 0.5777
+
+Training precision: 0.9943
+Validation precision: 0.9941
+
+Training recall: 0.4144
+Validation recall: 0.4086
+
+------------------------------------------------------------------
+
+------------------------- Model 5 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  128    1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.6027
+Validation F1-score: 0.5984
+
+Training precision: 0.9930
+Validation precision: 0.9941
+
+Training recall: 0.4327
+Validation recall: 0.4286
+
+------------------------------------------------------------------
+
+The best configurations based on the F1 score are:
+Configuration 5: F1 Score = 0.5984
+Configuration 4: F1 Score = 0.5777
+
+
+=================================================================
+                  START BATCH RUN: 20-04-2026
+=================================================================
+
+
+------------------ Training hyperparameters ---------------------
+
+Learning rate = 0.02
+Momentum coefficient = 0.80
+Number of epochs = 50.00
+Minibatch size = 64.00
+Regularization coefficient = 0.04
+
+Positivity Threshold = 0.60
+
+------------------------------------------------------------------
+
+------------------------- Model 1 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  64  32  16   1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.6528
+Validation F1-score: 0.6514
+
+Training precision: 0.9853
+Validation precision: 0.9864
+
+Training recall: 0.4889
+Validation recall: 0.4869
+
+------------------------------------------------------------------
+
+------------------------- Model 2 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  128   64   32    1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.6334
+Validation F1-score: 0.6321
+
+Training precision: 0.9890
+Validation precision: 0.9892
+
+Training recall: 0.4660
+Validation recall: 0.4652
+
+------------------------------------------------------------------
+
+------------------------- Model 3 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  256   64   16    1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.6463
+Validation F1-score: 0.6453
+
+Training precision: 0.9881
+Validation precision: 0.9889
+
+Training recall: 0.4811
+Validation recall: 0.4816
+
+------------------------------------------------------------------
+
+------------------------- Model 4 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  64  16   1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.6665
+Validation F1-score: 0.6655
+
+Training precision: 0.9859
+Validation precision: 0.9848
+
+Training recall: 0.5037
+Validation recall: 0.5035
+
+------------------------------------------------------------------
+
+------------------------- Model 5 ------------------------------
+---------------- Neural Network configuration -------------------
+
+Neurons per layer: [8  128    1]
+Weights initialization method: he_init
+------------------------------------------------------------------
+------------------------ Results -----------------------------------
+Training F1-score: 0.6821
+Validation F1-score: 0.6813
+
+Training precision: 0.9848
+Validation precision: 0.9851
+
+Training recall: 0.5218
+Validation recall: 0.5209
+
+------------------------------------------------------------------
+
+The best configurations based on the F1 score are:
+Configuration 5: F1 Score = 0.6813
+Configuration 4: F1 Score = 0.6655

@@ -1,0 +1,134 @@
+=================================================================
+              START HYPERPARAMETER TUNING: 20-04-2026 11:53
+=================================================================
+
+---------------- Neural Network configuration 1 ----------------
+
+Neurons per layer: [8  128    1]
+Weights initialization method: he_init
+----------------------------------------------------------------
+
+---------------- Best training hyperparameters -----------------
+Learning Rate = 0.0010
+Momentum Coefficient = 0.8000
+Number of Epochs = 100
+Minibatch Size = 128
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8301
+Validation Precision = 0.9688
+Validation Recall = 0.7265
+------------------------------------------------------------------
+
+
+---------------- Second best training hyperparameters ------------
+Learning Rate = 0.0020
+Momentum Coefficient = 0.8000
+Number of Epochs = 50
+Minibatch Size = 128
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8300
+Validation Precision = 0.9699
+Validation Recall = 0.7256
+----------------------------------------------------------------
+
+---------------- Neural Network configuration 2 ----------------
+
+Neurons per layer: [8  64  16   1]
+Weights initialization method: he_init
+----------------------------------------------------------------
+
+---------------- Best training hyperparameters -----------------
+Learning Rate = 0.0100
+Momentum Coefficient = 0.8000
+Number of Epochs = 50
+Minibatch Size = 128
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8391
+Validation Precision = 0.9640
+Validation Recall = 0.7430
+------------------------------------------------------------------
+
+
+---------------- Second best training hyperparameters ------------
+Learning Rate = 0.0020
+Momentum Coefficient = 0.9500
+Number of Epochs = 100
+Minibatch Size = 128
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8373
+Validation Precision = 0.9640
+Validation Recall = 0.7404
+-----------------------------------------------------------------
+
+=================================================================
+              START HYPERPARAMETER TUNING: 20-04-2026 16:09
+=================================================================
+
+
+Positivity Threshold = 0.60
+---------------- Neural Network configuration 1 ----------------
+
+Neurons per layer: [8  128    1]
+Weights initialization method: he_init
+----------------------------------------------------------------
+
+---------------- Best training hyperparameters -----------------
+Learning Rate = 0.0010
+Momentum Coefficient = 0.8000
+Number of Epochs = 50
+Minibatch Size = 64
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8573
+Validation Precision = 0.9591
+Validation Recall = 0.7753
+-----------------------------------------------------------------
+
+
+---------------- Second best training hyperparameters -----------
+Learning Rate = 0.0020
+Momentum Coefficient = 0.8000
+Number of Epochs = 50
+Minibatch Size = 128
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8573
+Validation Precision = 0.9591
+Validation Recall = 0.7752
+-----------------------------------------------------------------
+
+---------------- Neural Network configuration 2 -----------------
+
+Neurons per layer: [8  64  16   1]
+Weights initialization method: he_init
+-----------------------------------------------------------------
+
+---------------- Best training hyperparameters ------------------
+Learning Rate = 0.0010
+Momentum Coefficient = 0.9500
+Number of Epochs = 50
+Minibatch Size = 64
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8628
+Validation Precision = 0.9447
+Validation Recall = 0.7945
+-----------------------------------------------------------------
+
+
+---------------- Second best training hyperparameters -----------
+Learning Rate = 0.0100
+Momentum Coefficient = 0.8000
+Number of Epochs = 50
+Minibatch Size = 128
+Regularization Coefficient = 0.0040
+
+Validation F1-score = 0.8617
+Validation Precision = 0.9432
+Validation Recall = 0.7936
+-----------------------------------------------------------------
+
